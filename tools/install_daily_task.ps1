@@ -10,7 +10,7 @@
 param([string]$Heure = "10:10")
 $ErrorActionPreference = "Stop"
 $script = Join-Path $PSScriptRoot "auto_drafts.ps1"
-$action  = New-ScheduledTaskAction -Execute "powershell.exe" -Argument ("-NoProfile -ExecutionPolicy Bypass -File \"" + $script + "\"")
+$action  = New-ScheduledTaskAction -Execute "powershell.exe" -Argument ('-NoProfile -ExecutionPolicy Bypass -File "' + $script + '"')
 $trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday,Tuesday,Wednesday,Thursday,Friday -At $Heure
 $set     = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 20)
 Register-ScheduledTask -TaskName "diplo_es drafts quotidiens" -Action $action -Trigger $trigger -Settings $set -Description "git pull + brouillons Outlook (rien n'est envoye)" -Force | Out-Null
