@@ -35,3 +35,10 @@ offices économiques et commerciaux, conseillers du travail, de l'éducation...)
 - Attachés de défense : non vus au BOE à titre individuel (à confirmer avec AGS Espagne). Autres ministères : à valider
   avec Antonio sur l'historique de 12 mois.
 - Pas de lettre type ni d'e-mail suggéré pour le diplomate tant qu'AGS Espagne n'a pas fourni son modèle.
+
+## Automatisation quotidienne (03/12/2026)
+
+1. **GitHub** : `notify.yml` tourne tout seul du lundi au vendredi (il remplit seulement `data/outbox.json`, rien n'est envoyé).
+2. **Ton PC** : une fois, `powershell -ExecutionPolicy Bypass -File tools\install_daily_task.ps1` crée une tâche
+   Windows qui, chaque matin de semaine, lance `tools\auto_drafts.ps1` (git pull + brouillons Outlook).
+   Journal : `auto_drafts.log`. Prérequis : Outlook classique ; si le PC est éteint, la tâche part au rallumage.
