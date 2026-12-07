@@ -49,8 +49,16 @@ Set-Location $Repo
 
 if (-not $NoPull) {
     Write-Host "== git pull ==" -ForegroundColor Cyan
-    git pull --rebase
-    if ($LASTEXITCODE -ne 0) { throw "git pull a échoué. Résous ça d'abord, ou relance avec -NoPull." }
+    # git écrit sa progression sur stderr ("From https://...") : avec ErrorActionPreference=Stop et
+    # une sortie redirigée (tâche planifiée), PowerShell 5 la prend pour une erreur et arrête tout.
+    # On lit donc stderr comme du texte et on ne juge que le code de retour.
+    $eapAvant = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    $sortieGit = & git pull --rebase --autostash 2>&1 | ForEach-Object { "$_" }
+    $codeGit = $LASTEXITCODE
+    $ErrorActionPreference = $eapAvant
+    $sortieGit | ForEach-Object { Write-Host $_ }
+    if ($codeGit -ne 0) { throw "git pull a échoué. Résous ça d'abord, ou relance avec -NoPull." }
 }
 
 $OutboxPath = Join-Path $Repo "data/outbox.json"

@@ -4,7 +4,10 @@ on:
   # Planification réactivée le 03/12/2026 avec l'accord de Leon (l'IT valide les brouillons Outlook
   # créés puis envoyés à la main ; seul Brevo est refusé).
   schedule:
-    - cron: "30 6 * * 1-5"
+    # Deux créneaux (minutes impaires, plus tôt) : GitHub retarde souvent les crons pile à l'heure
+    # de plusieurs heures. Le 2e passage ne refait rien de ce que le 1er a déjà vu (data/seen.json).
+    - cron: "7 4 * * 1-5"
+    - cron: "37 6 * * 1-5"
   # Le workflow ne PREND RIEN ET N'ENVOIE RIEN : il remplit data/outbox.json ; les brouillons Outlook
   # sont créés en local par tools/create_outlook_drafts.ps1, et c'est toi qui relis puis envoies.
   workflow_dispatch:
@@ -36,6 +39,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: notify
+  cancel-in-progress: false
 
 jobs:
   notify:
