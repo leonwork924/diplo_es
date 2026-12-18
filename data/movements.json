@@ -318,5 +318,18 @@
     ],
     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23790",
     "detected": "2026-11-17"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "resolution",
+    "person": "",
+    "post": "Resuelve la convocatoria de libre designación, efectuada por Resolución de 24 de junio de 2026, en la Consejería de Trabajo, Migraciones y Seguridad Social en Argentina",
+    "place": "",
+    "ministry": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
+    "boe_ids": [
+      "BOE-A-2026-26486"
+    ],
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26486",
+    "detected": "2026-12-18"
   }
 ]
