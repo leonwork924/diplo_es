@@ -331,5 +331,18 @@
     ],
     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26486",
     "detected": "2026-12-18"
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "vacancy",
+    "person": "",
+    "post": "Convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Carrera Diplomática",
+    "place": "",
+    "ministry": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+    "boe_ids": [
+      "BOE-A-2026-26804"
+    ],
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804",
+    "detected": "2026-12-22"
   }
 ]

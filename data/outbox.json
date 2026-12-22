@@ -16,5 +16,23 @@
       "branch": "AGS Spain",
       "link": "https://www.boe.es/boe/dias/2026/12/18/"
     }
+  },
+  {
+    "id": "BOE-DIGEST:2026-12-22:d1f0e82b",
+    "created": "2026-12-22",
+    "to": [
+      "antonio.gonzalez@ags-globalsolutions.com",
+      "karolyn.perez@ags-globalsolutions.com",
+      "sonia.sanchez@ags-globalsolutions.com"
+    ],
+    "subject": "[Diplo ES] BOE alert 2026-12-14 to 2026-12-22 (other moves) -- 1 vacancy",
+    "body": "BOE alert, 2026-12-14 to 2026-12-22: 1 vacancy.\n\nVACANCIES (NO NAME YET) (1)\n  - Convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Carrera Diplomática\n      Ministry: MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN  |  BOE date: 2026-12-22\n      > 43. El Derecho Mercantil. Los sujetos de la actividad mercantil: el comerciante y las sociedades mercantiles. El establecimiento de la empresa en el exterior: sucursales, filiales, agrupaciones de empresas. Contratos mer\n      > 28. La Carrera Diplomática. Categorías y ascensos. La provisión de puestos de trabajo en el extranjero. Otros Cuerpos de la Administración del Estado en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. P\n      > 32. La inversión extranjera en España. La inversión española en el exterior.\n      > 33. Internacionalización de la empresa española. Presencia de las principales empresas españolas en el exterior por sectores. Potencial de la presencia económica de la empresa española en el exterior.\n      > 34. La acción económica y comercial del Estado en el exterior: promoción comercial, concursos y licitaciones públicas internacionales, protección de inversiones. El arbitraje comercial y en materia de inversiones. La dip\n      > 50. España como potencia cultural, científica y deportiva. Los vectores del poder blando español. La acción cultural en el exterior, con especial referencia al Instituto Cervantes, a la AECID y a la acción de las represe\n      > En el recuadro 15, «Cuerpo o Escala», se consignará «Carrera Diplomática»; «código», se consignará «0001».\n      > Presidente: Hermógenes López García de Lomana, Carrera Diplomática.\n      > – Natalia Suárez de Puga Canosa, Carrera Diplomática.\n      > Secretaria: Diana Barbachano Bell, Carrera Diplomática.\n      > Presidenta: Mencía Manso de Zúñiga, Carrera Diplomática.\n      > Secretaria: Elena Justina Moreno González-Páramo, Carrera Diplomática.\n      (lines extracted automatically from the BOE text: check the link)\n      https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804\n\nSource: Boletin Oficial del Estado (BOE), sections II.A and II.B, all ministries.\nAutomatic alert: please check the BOE link before contacting anyone.",
+    "meta": {
+      "name": "BOE alert 2026-12-22",
+      "event": "digest",
+      "location": "",
+      "branch": "AGS Spain",
+      "link": "https://www.boe.es/boe/dias/2026/12/22/"
+    }
   }
 ]

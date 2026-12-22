@@ -1,4 +1,3 @@
-  2026-12-13 : pas de BOE
   2026-12-14 : 297 textes lus, 0 mouvement(s)
   2026-12-15 : 317 textes lus, 0 mouvement(s)
   2026-12-16 : 160 textes lus, 0 mouvement(s)
@@ -7,7 +6,37 @@
   2026-12-19 : 222 textes lus, 0 mouvement(s)
   2026-12-20 : pas de BOE
   2026-12-21 : 306 textes lus, 0 mouvement(s)
-7 jour(s) de BOE lus entre 2026-12-13 et 2026-12-21 ; 0 mouvement(s) nouveau(x).
-  rien de nouveau
+  2026-12-22 : 308 textes lus, 1 mouvement(s)
+8 jour(s) de BOE lus entre 2026-12-14 et 2026-12-22 ; 1 mouvement(s) nouveau(x).
+  vacancy: 1
+  [PAR ANNEE] 2026 : vacancy: 1 (total 1)
 
-0 mouvement(s), pas d alerte (aucun envoi par ce script).
+======================================================================
+TO: antonio.gonzalez@ags-globalsolutions.com, karolyn.perez@ags-globalsolutions.com, sonia.sanchez@ags-globalsolutions.com
+SUBJECT: [Diplo ES] BOE alert 2026-12-14 to 2026-12-22 (other moves) -- 1 vacancy
+----------------------------------------------------------------------
+BOE alert, 2026-12-14 to 2026-12-22: 1 vacancy.
+
+VACANCIES (NO NAME YET) (1)
+  - Convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Carrera Diplomática
+      Ministry: MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN  |  BOE date: 2026-12-22
+      > 43. El Derecho Mercantil. Los sujetos de la actividad mercantil: el comerciante y las sociedades mercantiles. El establecimiento de la empresa en el exterior: sucursales, filiales, agrupaciones de empresas. Contratos mer
+      > 28. La Carrera Diplomática. Categorías y ascensos. La provisión de puestos de trabajo en el extranjero. Otros Cuerpos de la Administración del Estado en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. P
+      > 32. La inversión extranjera en España. La inversión española en el exterior.
+      > 33. Internacionalización de la empresa española. Presencia de las principales empresas españolas en el exterior por sectores. Potencial de la presencia económica de la empresa española en el exterior.
+      > 34. La acción económica y comercial del Estado en el exterior: promoción comercial, concursos y licitaciones públicas internacionales, protección de inversiones. El arbitraje comercial y en materia de inversiones. La dip
+      > 50. España como potencia cultural, científica y deportiva. Los vectores del poder blando español. La acción cultural en el exterior, con especial referencia al Instituto Cervantes, a la AECID y a la acción de las represe
+      > En el recuadro 15, «Cuerpo o Escala», se consignará «Carrera Diplomática»; «código», se consignará «0001».
+      > Presidente: Hermógenes López García de Lomana, Carrera Diplomática.
+      > – Natalia Suárez de Puga Canosa, Carrera Diplomática.
+      > Secretaria: Diana Barbachano Bell, Carrera Diplomática.
+      > Presidenta: Mencía Manso de Zúñiga, Carrera Diplomática.
+      > Secretaria: Elena Justina Moreno González-Páramo, Carrera Diplomática.
+      (lines extracted automatically from the BOE text: check the link)
+      https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804
+
+Source: Boletin Oficial del Estado (BOE), sections II.A and II.B, all ministries.
+Automatic alert: please check the BOE link before contacting anyone.
+======================================================================
+
+1 mouvement(s), 1 e-mail(s) mis en file dans data/outbox.json (aucun envoi par ce script).
