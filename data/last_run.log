@@ -1,42 +1,15 @@
-  2026-12-14 : 297 textes lus, 0 mouvement(s)
-  2026-12-15 : 317 textes lus, 0 mouvement(s)
-  2026-12-16 : 160 textes lus, 0 mouvement(s)
-  2026-12-17 : 232 textes lus, 0 mouvement(s)
-  2026-12-18 : 225 textes lus, 0 mouvement(s)
-  2026-12-19 : 222 textes lus, 0 mouvement(s)
-  2026-12-20 : pas de BOE
-  2026-12-21 : 306 textes lus, 0 mouvement(s)
-  2026-12-22 : 308 textes lus, 1 mouvement(s)
-8 jour(s) de BOE lus entre 2026-12-14 et 2026-12-22 ; 1 mouvement(s) nouveau(x).
-  vacancy: 1
-  [PAR ANNEE] 2026 : vacancy: 1 (total 1)
+  2026-12-14 : ECHEC (BOE 2026-12-14 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261214 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14cfe0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-15 : ECHEC (BOE 2026-12-15 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261215 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14e150>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-16 : ECHEC (BOE 2026-12-16 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261216 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14ec90>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-17 : ECHEC (BOE 2026-12-17 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261217 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14f350>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-18 : ECHEC (BOE 2026-12-18 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261218 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14fcb0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-19 : ECHEC (BOE 2026-12-19 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261219 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14fc20>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-20 : ECHEC (BOE 2026-12-20 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261220 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14efc0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-21 : ECHEC (BOE 2026-12-21 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261221 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f14e1e0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-22 : ECHEC (BOE 2026-12-22 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261222 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7f8e5f1704d0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+⚠ 9 jour(s) en échec : 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22
+0 jour(s) de BOE lus entre 2026-12-14 et 2026-12-22 ; 0 mouvement(s) nouveau(x).
+⚠ AUCUN BOE lu : vérifie l'accès à boe.es (l'API ne répond pas ou pas en JSON).
+  rien de nouveau
 
-======================================================================
-TO: antonio.gonzalez@ags-globalsolutions.com, karolyn.perez@ags-globalsolutions.com, sonia.sanchez@ags-globalsolutions.com
-SUBJECT: [Diplo ES] BOE alert 2026-12-14 to 2026-12-22 (other moves) -- 1 vacancy
-----------------------------------------------------------------------
-BOE alert, 2026-12-14 to 2026-12-22: 1 vacancy.
-
-VACANCIES (NO NAME YET) (1)
-  - Convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en la Carrera Diplomática
-      Ministry: MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN  |  BOE date: 2026-12-22
-      > 43. El Derecho Mercantil. Los sujetos de la actividad mercantil: el comerciante y las sociedades mercantiles. El establecimiento de la empresa en el exterior: sucursales, filiales, agrupaciones de empresas. Contratos mer
-      > 28. La Carrera Diplomática. Categorías y ascensos. La provisión de puestos de trabajo en el extranjero. Otros Cuerpos de la Administración del Estado en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación. P
-      > 32. La inversión extranjera en España. La inversión española en el exterior.
-      > 33. Internacionalización de la empresa española. Presencia de las principales empresas españolas en el exterior por sectores. Potencial de la presencia económica de la empresa española en el exterior.
-      > 34. La acción económica y comercial del Estado en el exterior: promoción comercial, concursos y licitaciones públicas internacionales, protección de inversiones. El arbitraje comercial y en materia de inversiones. La dip
-      > 50. España como potencia cultural, científica y deportiva. Los vectores del poder blando español. La acción cultural en el exterior, con especial referencia al Instituto Cervantes, a la AECID y a la acción de las represe
-      > En el recuadro 15, «Cuerpo o Escala», se consignará «Carrera Diplomática»; «código», se consignará «0001».
-      > Presidente: Hermógenes López García de Lomana, Carrera Diplomática.
-      > – Natalia Suárez de Puga Canosa, Carrera Diplomática.
-      > Secretaria: Diana Barbachano Bell, Carrera Diplomática.
-      > Presidenta: Mencía Manso de Zúñiga, Carrera Diplomática.
-      > Secretaria: Elena Justina Moreno González-Páramo, Carrera Diplomática.
-      (lines extracted automatically from the BOE text: check the link)
-      https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26804
-
-Source: Boletin Oficial del Estado (BOE), sections II.A and II.B, all ministries.
-Automatic alert: please check the BOE link before contacting anyone.
-======================================================================
-
-1 mouvement(s), 1 e-mail(s) mis en file dans data/outbox.json (aucun envoi par ce script).
+0 mouvement(s), pas d alerte (aucun envoi par ce script).
