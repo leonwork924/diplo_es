@@ -1,13 +1,15 @@
-  2026-12-20 : pas de BOE
-  2026-12-21 : 306 textes lus, 0 mouvement(s)
-  2026-12-22 : 308 textes lus, 0 mouvement(s)
-  2026-12-23 : 290 textes lus, 0 mouvement(s)
-  2026-12-24 : 288 textes lus, 0 mouvement(s)
-  2026-12-25 : 84 textes lus, 0 mouvement(s)
-  2026-12-26 : 187 textes lus, 0 mouvement(s)
-  2026-12-27 : pas de BOE
-  2026-12-28 : 387 textes lus, 0 mouvement(s)
-7 jour(s) de BOE lus entre 2026-12-20 et 2026-12-28 ; 0 mouvement(s) nouveau(x).
+  2026-12-21 : ECHEC (BOE 2026-12-21 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261221 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab203bef0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-22 : ECHEC (BOE 2026-12-22 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261222 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab2059b80>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-23 : ECHEC (BOE 2026-12-23 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261223 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205a720>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-24 : ECHEC (BOE 2026-12-24 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261224 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205ade0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-25 : ECHEC (BOE 2026-12-25 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261225 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205b6e0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-26 : ECHEC (BOE 2026-12-26 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261226 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205b440>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-27 : ECHEC (BOE 2026-12-27 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261227 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205a9c0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-28 : ECHEC (BOE 2026-12-28 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261228 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab2059ac0>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+  2026-12-29 : ECHEC (BOE 2026-12-29 : échec après 2 essais (HTTPSConnectionPool(host='boe.es', port=443): Max retries exceeded with url: /datosabiertos/api/boe/sumario/20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='boe.es', port=443) at 0x7faab205be90>, 'Connection to boe.es timed out. (connect timeout=20)')))) -> jour ignoré, il sera relu au prochain run si days_back le couvre.
+⚠ 9 jour(s) en échec : 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28, 2026-12-29
+0 jour(s) de BOE lus entre 2026-12-21 et 2026-12-29 ; 0 mouvement(s) nouveau(x).
+⚠ AUCUN BOE lu : vérifie l'accès à boe.es (l'API ne répond pas ou pas en JSON).
   rien de nouveau
 
 0 mouvement(s), pas d alerte (aucun envoi par ce script).
